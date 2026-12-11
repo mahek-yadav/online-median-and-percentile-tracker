@@ -1,0 +1,10 @@
+Running tests...
+[PASS] single value
+[PASS] even number of values
+[PASS] increasing values
+[PASS] decreasing values
+[PASS] repeated values
+[PASS] negative values and zero
+[PASS] large 64-bit values
+[PASS] invalid percentile input
+Result: 8 / 8 test groups passed.

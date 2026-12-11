@@ -1,0 +1,6 @@
+n=100 | two heaps: 0.029469 ms | sorting baseline: 0.041795 ms | PASS
+n=500 | two heaps: 0.034180 ms | sorting baseline: 2.171329 ms | PASS
+n=1000 | two heaps: 0.065810 ms | sorting baseline: 12.295685 ms | PASS
+n=2000 | two heaps: 0.203690 ms | sorting baseline: 65.914086 ms | PASS
+n=5000 | two heaps: 0.443542 ms | sorting baseline: 493.795532 ms | PASS
+Saved averages to benchmark_results.csv and individual runs to benchmark_raw_measurements.csv

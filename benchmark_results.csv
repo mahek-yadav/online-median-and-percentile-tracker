@@ -1,0 +1,6 @@
+n,repetitions,two_heap_update_ms_avg,baseline_sort_each_insert_ms_avg,percentile_query_ms_avg,correctness
+100,5,0.0076334,0.0232166,0.0046248,PASS
+500,5,0.0291582,0.287033,0.0289334,PASS
+1000,5,0.0573584,0.997892,0.0616418,PASS
+2000,5,0.0992252,2.95419,0.111208,PASS
+5000,5,0.179733,11.9603,0.248042,PASS
