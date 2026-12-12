@@ -2,9 +2,6 @@
 #include <vector>
 using namespace std;
 
-#include <vector>
-using namespace std;
-
 class MedianTracker {
 private:
     vector<long long> lowerHeap;
